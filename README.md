@@ -7,6 +7,8 @@ An application for Formula 1 enthusiasts to view race calendars, driver and cons
 
 Pitwall is a desktop Formula 1 reference app. Find a Grand Prix, read the finishing order and compare driver and constructor standings without leaving the selected season. The app opens with local data and offers an optional Jolpica F1 refresh.
 
+**[Start here · Illustrated run and demo guide](docs/RunAndDemo.md)**
+
 ![Pitwall desktop calendar](docs/screenshots/start.png)
 
 ## Run the source project
