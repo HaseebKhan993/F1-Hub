@@ -1,44 +1,122 @@
-# Requirements specification
+# Requirements Specification
 
-**CP3490 · Pitwall · Release 1.0**  
-This specification covers a single-user, read-only Android app and its optional desktop companion. The fan is the primary actor. Jolpica F1 supplies external records. The instructor can reproduce the same tasks as a fan.
+F1 Hub · CP3490 Software Engineering · Fall 2026
 
-## Repository organization
+## 1. Introduction
 
-The [repository map](RepositoryOrganization.md) defines the root files, source packages, test location, data files and diagram conventions. The [backlog](ProductBacklog.md) links each feature to its [user story](UserStories.md), the use cases and the [verification plan](Testing.md).
+### 1.1 Purpose
 
-## Functional requirements
+This document describes what a fan can do in F1 Hub and how to check the app's behaviour. The [user stories](UserStories.md) and [product backlog](ProductBacklog.md) use the requirement IDs below.
 
-| ID | Required behaviour | Acceptance check |
+### 1.2 Scope
+
+F1 Hub is a read-only Android app. It connects the calendar to race results, driver and team profiles, standings and the drivers' title archive. The season files work offline. Older seasons and refreshed results depend on Jolpica F1.
+
+### 1.3 Stakeholders
+
+| Stakeholder | Role | Need |
 | --- | --- | --- |
-| FR01 | Show the selected season in date order with round, event, UTC date, circuit, location and status. Highlight the next scheduled race without results or the finale if none remains. | The 2024 snapshot shows 24 rounds. A simulated date before Bahrain identifies it as upcoming. |
-| FR02 | Display driver nationality, latest team in that season, all listed teams, points, wins and podium finishes. | Max Verstappen in 2024 has 437 points, 9 wins and 14 podiums. |
-| FR03 | Display a constructor’s nationality, season drivers, points, wins, podiums and prior drivers’ titles associated with that team name. | McLaren in 2024 has Norris and Piastri, 666 points and 6 wins. |
-| FR04 | Switch between separate driver and constructor standings sorted by published position, preserving championship points. | The two 2024 leaders are Verstappen and McLaren. |
-| FR05 | Show previous drivers’ champions by season, with nationality, teams, points and total titles in the archive. Support year, name and team search. | Searching 2020 returns Hamilton, Mercedes and seven career titles. |
-| FR06 | Search the active season by Grand Prix, circuit or location. Open a round from the calendar or results list and show the winner, podium, finishing order, status and points where available. | Monaco 2024 shows Leclerc, Piastri and Sainz in that order, followed by the remaining entries. |
-| FR07 | Retain the selected year across the season views. Provide offline 2024–26 data and allow online requests for earlier years from 1950. | Switch to 2024, visit Drivers, then Standings. Both retain 2024. Champions covers all years. |
-| FR08 | Refresh the active season over HTTPS, combine paginated responses and label the data source. Keep the prior season on a failed download. | The fixture for 2024 joins 479 result rows. An unavailable service gives an error while the existing data remains accessible. |
-| FR09 | Support case- and accent-insensitive searches, an empty state and clearing a search. | Perez matches Pérez. An unknown circuit gives no matches. Clearing restores the list. |
+| Regular fan | Primary user | Find races and compare results across a season |
+| New fan | Primary user | Understand who drove for a team and who won each championship |
+| Student developer | Development | Build the Android app and check its behaviour against known races |
+| Instructor | Assessment | Review the documents and try the working features |
 
-## Non-functional requirements
+## 2. Functional Requirements
 
-These are acceptance targets. Recorded observations and remaining platform checks appear in [Testing](Testing.md).
+### 2.1 Race Calendar
 
-| ID | Quality | Measurable target | Verification |
+| ID | Requirement |
+| --- | --- |
+| FR-1.1 | List the selected season's races in date order with round, Grand Prix, UTC date, circuit, city and country. |
+| FR-1.2 | Label each round Complete, Upcoming, Today or Awaiting results. Published results take priority over the date. |
+| FR-1.3 | Highlight the first race without results dated today or later. If none remains, highlight the season finale. |
+
+### 2.2 Driver Profiles
+
+| ID | Requirement |
+| --- | --- |
+| FR-2.1 | Open a driver from Grid or Standings and show nationality, latest team and all listed teams for that season. |
+| FR-2.2 | Show season points, wins and the number of Grand Prix finishes in positions 1 to 3. |
+| FR-2.3 | List title years through the selected season and up to five recent results. Open a result when tapped. |
+
+### 2.3 Constructor Profiles
+
+| ID | Requirement |
+| --- | --- |
+| FR-3.1 | Open a constructor from Grid or Standings and show nationality and the season's driver line-up without duplicate names. |
+| FR-3.2 | Show championship points, wins, top-three finishes and the Grands Prix won that year. |
+| FR-3.3 | List earlier drivers' championship years associated with the same team name. |
+
+### 2.4 Championship Standings
+
+| ID | Requirement |
+| --- | --- |
+| FR-4.1 | Show separate Drivers and Constructors tables ordered by the published championship position, with points and wins. |
+| FR-4.2 | Open the corresponding profile when a row is tapped. Show a message if the table is unavailable. |
+
+### 2.5 World Champions
+
+| ID | Requirement |
+| --- | --- |
+| FR-5.1 | List drivers' champions from 2026 back to 1950 with year, name, nationality, team or teams and points. |
+| FR-5.2 | Filter by year, driver or team. Count career titles by driver across the entire archive even when filtered. |
+
+### 2.6 Historical Race Results
+
+| ID | Requirement |
+| --- | --- |
+| FR-6.1 | Find races by Grand Prix, circuit or location in Calendar and Results. Show the winner in Results when known. |
+| FR-6.2 | Open the selected round and show the podium and finishing positions with driver, team, status and points. |
+| FR-6.3 | If no results have been posted, keep the race details visible and explain that the results are pending. |
+
+### 2.7 Season Selection
+
+| ID | Requirement |
+| --- | --- |
+| FR-7.1 | Open the bundled 2026 season at launch. Offer years back to 1950 and label each choice Offline, Loaded or Online. |
+| FR-7.2 | Use an in-memory copy first, then a bundled file if available. Keep the chosen year across Calendar, Results, Grid and Standings. |
+
+### 2.8 Online Seasons
+
+| ID | Requirement |
+| --- | --- |
+| FR-8.1 | Request the schedule, driver standings and results from Jolpica on refresh or when opening an uncached online year. Request constructor standings from 1958 onward. |
+| FR-8.2 | Collect result pages and group entries by round. Show loading progress and identify the data source. |
+| FR-8.3 | Keep successful downloads in memory for the session. Show an error and retain the previous season after a failed request. |
+
+### 2.9 Search and Clear
+
+| ID | Requirement |
+| --- | --- |
+| FR-9.1 | Filter Calendar, Results, Grid and Titles on the device. Ignore case, accents and surrounding spaces. |
+| FR-9.2 | Show a no-matches message for an unsuccessful search. Let the fan clear the text to restore the list. |
+
+## 3. Non-Functional Requirements
+
+| ID | Category | Requirement | How to check it |
 | --- | --- | --- | --- |
-| NFR01 | Portability | Build a debug APK with the Gradle wrapper, JDK 21 and Android SDK 35. Support API 26 and above. | Check the APK manifest and run on an Android phone or virtual device. |
-| NFR02 | Availability | All six views must work for each bundled season with the network disabled after initial setup. | Disconnect, restart and perform M01–M06 for each year. |
-| NFR03 | Responsiveness | Network work must run off the UI thread, with a visible loading state and a 15-second HTTP read timeout. | Review the coroutine and Java client. Navigate during a refresh. |
-| NFR04 | Usability | At 390 × 844 dp, keep five navigation tabs visible. Make all six features accessible, with Drivers and Constructors grouped under Grid. | Use the phone walkthrough, vertical scrolling and Back. |
-| NFR05 | Data integrity | Preserve fractional points, merge split races and distinguish unpublished results from zero points. | Check the 2021 champion’s 395.5 points, Miami 2024 and a race with no results. |
-| NFR06 | Privacy | No account, API secret, telemetry or search string sent to the service. Only season and pagination parameters leave the app. | Review the request paths and search functions. |
-| NFR07 | Maintainability | A single test command must run the regression suite using local data without an API connection once dependencies are cached. | Run the offline test command from the README. |
+| NFR-1 | Compatibility | Support Android 8.0 (API 26) and newer. | Check the minimum SDK in the [Android build](../src/F1-Hub/app/build.gradle.kts) and open the APK on a supported device. |
+| NFR-2 | Offline access | The three included seasons and title archive must work without a connection after installation. | Disable the network, restart the app and open each year and Titles. |
+| NFR-3 | Responsiveness | Run requests off the UI thread with an 8-second connection timeout and a 15-second read timeout. | Check the background dispatcher in [MainActivity.kt](../src/F1-Hub/app/src/main/kotlin/pitwall/android/MainActivity.kt) and both values in [Jolpica.java](../src/F1-Hub/core/src/main/java/pitwall/Jolpica.java). |
+| NFR-4 | Recovery | A failed refresh must leave the previous season usable. | With 2024 open, disconnect, refresh, dismiss the error and open Monaco. |
+| NFR-5 | Accuracy | Split results must stay with the correct round and retain position order. | Check that the two parts of the 2024 Miami result combine into positions 1 to 20. |
+| NFR-6 | Privacy | Search text must stay on the device. | Inspect the [local filter](../src/F1-Hub/core/src/main/kotlin/pitwall/Season.kt) and [request paths](../src/F1-Hub/core/src/main/kotlin/pitwall/Repository.kt) for any query text sent to Jolpica. |
 
-## Rules and boundaries
+## 4. Constraints and Assumptions
 
-- “Team” refers to a constructor. A driver who changed teams has a latest race team and a list of season teams. An earlier year never uses today’s roster.
-- Points and wins come from published standings. The app counts one podium per top-three Grand Prix result. Sprint points can contribute to championship totals, so the app does not reconstruct the championship from race points.
-- The championship archive covers 1950–2026. A title is counted by driver ID. A constructor profile lists previous drivers’ title years under the same team name. Historical renames are not merged.
-- Dates use UTC. A race without results is labelled Upcoming, Today or Awaiting results according to its date. A published result takes priority.
-- Historical records depend on API coverage. For years before 1958, no constructor standings are requested. Switching to Titles always shows the bundled archive.
+- A season download lasts for the current app session. The bundled files stay unchanged.
+- Championship points come from the standings. Podium counts come from Grand Prix results.
+- The title archive is separate from season downloads. Refreshing a season leaves that archive unchanged.
+
+## 5. Glossary
+
+| Term | Meaning in F1 Hub |
+| --- | --- |
+| Constructor | A Formula 1 team |
+| Round | The number assigned to a Grand Prix within one season |
+| Podium | A finish in first, second or third place |
+| Offline | A year included in the app |
+| Loaded | A year downloaded and held in memory |
+| Online | A year that needs a download |
+
+[Documentation](../README.md#documentation)
