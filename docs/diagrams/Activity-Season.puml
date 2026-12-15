@@ -1,0 +1,27 @@
+@startuml
+skinparam shadowing false
+skinparam dpi 140
+skinparam defaultFontName DejaVu Sans
+skinparam activityBackgroundColor #EDF3FA
+skinparam activityBorderColor #234061
+skinparam arrowColor #375273
+start
+:Show offline 2026 season;
+:Choose a year or Refresh online;
+if (Refresh or no local data?) then (yes)
+  :Show loading indicator;
+  :Request calendar and standings;
+  :Request results pages until complete\nor an error occurs;
+  if (Requests and validation succeed?) then (yes)
+    :Group result rows by round;
+    :Cache downloaded season in memory;
+  else (no)
+    :Explain error and keep prior season;
+    stop
+  endif
+else (no)
+  :Use session cache or bundled JSON;
+endif
+:Display selected year and source;
+stop
+@enduml

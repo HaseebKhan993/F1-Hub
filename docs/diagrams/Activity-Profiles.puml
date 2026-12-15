@@ -1,0 +1,27 @@
+@startuml
+skinparam shadowing false
+skinparam dpi 140
+skinparam defaultFontName DejaVu Sans
+skinparam activityBackgroundColor #EDF3FA
+skinparam activityBorderColor #234061
+skinparam arrowColor #375273
+start
+:Open Drivers or Constructors;
+:Filter names or keep full list;
+if (Matches found?) then (yes)
+  :Select a profile;
+  if (Driver?) then (yes)
+    :Identify latest race team;
+    :Count top-three results for driver;
+    :Show nationality, titles and recent finishes;
+  else (no)
+    :Identify season line-up;
+    :Count top-three results for team;
+    :Show past drivers' titles and race wins;
+  endif
+  :Display points, wins and podiums;
+else (no)
+  :Explain missing standings or empty search;
+endif
+stop
+@enduml

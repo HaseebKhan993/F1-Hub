@@ -1,0 +1,1547 @@
+[
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "442",
+    "wins": "10",
+    "Driver": {
+      "driverId": "antonelli",
+      "givenName": "Andrea Kimi",
+      "familyName": "Antonelli",
+      "nationality": "Italian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mercedes",
+        "name": "Mercedes",
+        "nationality": "German"
+      }
+    ],
+    "year": 2026
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "423",
+    "wins": "7",
+    "Driver": {
+      "driverId": "norris",
+      "givenName": "Lando",
+      "familyName": "Norris",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 2025
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "437",
+    "wins": "9",
+    "Driver": {
+      "driverId": "max_verstappen",
+      "givenName": "Max",
+      "familyName": "Verstappen",
+      "nationality": "Dutch"
+    },
+    "Constructors": [
+      {
+        "constructorId": "red_bull",
+        "name": "Red Bull",
+        "nationality": "Austrian"
+      }
+    ],
+    "year": 2024
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "575",
+    "wins": "19",
+    "Driver": {
+      "driverId": "max_verstappen",
+      "givenName": "Max",
+      "familyName": "Verstappen",
+      "nationality": "Dutch"
+    },
+    "Constructors": [
+      {
+        "constructorId": "red_bull",
+        "name": "Red Bull",
+        "nationality": "Austrian"
+      }
+    ],
+    "year": 2023
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "454",
+    "wins": "15",
+    "Driver": {
+      "driverId": "max_verstappen",
+      "givenName": "Max",
+      "familyName": "Verstappen",
+      "nationality": "Dutch"
+    },
+    "Constructors": [
+      {
+        "constructorId": "red_bull",
+        "name": "Red Bull",
+        "nationality": "Austrian"
+      }
+    ],
+    "year": 2022
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "395.5",
+    "wins": "10",
+    "Driver": {
+      "driverId": "max_verstappen",
+      "givenName": "Max",
+      "familyName": "Verstappen",
+      "nationality": "Dutch"
+    },
+    "Constructors": [
+      {
+        "constructorId": "red_bull",
+        "name": "Red Bull",
+        "nationality": "Austrian"
+      }
+    ],
+    "year": 2021
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "347",
+    "wins": "11",
+    "Driver": {
+      "driverId": "hamilton",
+      "givenName": "Lewis",
+      "familyName": "Hamilton",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mercedes",
+        "name": "Mercedes",
+        "nationality": "German"
+      }
+    ],
+    "year": 2020
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "413",
+    "wins": "11",
+    "Driver": {
+      "driverId": "hamilton",
+      "givenName": "Lewis",
+      "familyName": "Hamilton",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mercedes",
+        "name": "Mercedes",
+        "nationality": "German"
+      }
+    ],
+    "year": 2019
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "408",
+    "wins": "11",
+    "Driver": {
+      "driverId": "hamilton",
+      "givenName": "Lewis",
+      "familyName": "Hamilton",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mercedes",
+        "name": "Mercedes",
+        "nationality": "German"
+      }
+    ],
+    "year": 2018
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "363",
+    "wins": "9",
+    "Driver": {
+      "driverId": "hamilton",
+      "givenName": "Lewis",
+      "familyName": "Hamilton",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mercedes",
+        "name": "Mercedes",
+        "nationality": "German"
+      }
+    ],
+    "year": 2017
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "385",
+    "wins": "9",
+    "Driver": {
+      "driverId": "rosberg",
+      "givenName": "Nico",
+      "familyName": "Rosberg",
+      "nationality": "German"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mercedes",
+        "name": "Mercedes",
+        "nationality": "German"
+      }
+    ],
+    "year": 2016
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "381",
+    "wins": "10",
+    "Driver": {
+      "driverId": "hamilton",
+      "givenName": "Lewis",
+      "familyName": "Hamilton",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mercedes",
+        "name": "Mercedes",
+        "nationality": "German"
+      }
+    ],
+    "year": 2015
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "384",
+    "wins": "11",
+    "Driver": {
+      "driverId": "hamilton",
+      "givenName": "Lewis",
+      "familyName": "Hamilton",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mercedes",
+        "name": "Mercedes",
+        "nationality": "German"
+      }
+    ],
+    "year": 2014
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "397",
+    "wins": "13",
+    "Driver": {
+      "driverId": "vettel",
+      "givenName": "Sebastian",
+      "familyName": "Vettel",
+      "nationality": "German"
+    },
+    "Constructors": [
+      {
+        "constructorId": "red_bull",
+        "name": "Red Bull",
+        "nationality": "Austrian"
+      }
+    ],
+    "year": 2013
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "281",
+    "wins": "5",
+    "Driver": {
+      "driverId": "vettel",
+      "givenName": "Sebastian",
+      "familyName": "Vettel",
+      "nationality": "German"
+    },
+    "Constructors": [
+      {
+        "constructorId": "red_bull",
+        "name": "Red Bull",
+        "nationality": "Austrian"
+      }
+    ],
+    "year": 2012
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "392",
+    "wins": "11",
+    "Driver": {
+      "driverId": "vettel",
+      "givenName": "Sebastian",
+      "familyName": "Vettel",
+      "nationality": "German"
+    },
+    "Constructors": [
+      {
+        "constructorId": "red_bull",
+        "name": "Red Bull",
+        "nationality": "Austrian"
+      }
+    ],
+    "year": 2011
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "256",
+    "wins": "5",
+    "Driver": {
+      "driverId": "vettel",
+      "givenName": "Sebastian",
+      "familyName": "Vettel",
+      "nationality": "German"
+    },
+    "Constructors": [
+      {
+        "constructorId": "red_bull",
+        "name": "Red Bull",
+        "nationality": "Austrian"
+      }
+    ],
+    "year": 2010
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "95",
+    "wins": "6",
+    "Driver": {
+      "driverId": "button",
+      "givenName": "Jenson",
+      "familyName": "Button",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "brawn",
+        "name": "Brawn",
+        "nationality": "British"
+      }
+    ],
+    "year": 2009
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "98",
+    "wins": "5",
+    "Driver": {
+      "driverId": "hamilton",
+      "givenName": "Lewis",
+      "familyName": "Hamilton",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 2008
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "110",
+    "wins": "6",
+    "Driver": {
+      "driverId": "raikkonen",
+      "givenName": "Kimi",
+      "familyName": "Räikkönen",
+      "nationality": "Finnish"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 2007
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "134",
+    "wins": "7",
+    "Driver": {
+      "driverId": "alonso",
+      "givenName": "Fernando",
+      "familyName": "Alonso",
+      "nationality": "Spanish"
+    },
+    "Constructors": [
+      {
+        "constructorId": "renault",
+        "name": "Renault",
+        "nationality": "French"
+      }
+    ],
+    "year": 2006
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "133",
+    "wins": "7",
+    "Driver": {
+      "driverId": "alonso",
+      "givenName": "Fernando",
+      "familyName": "Alonso",
+      "nationality": "Spanish"
+    },
+    "Constructors": [
+      {
+        "constructorId": "renault",
+        "name": "Renault",
+        "nationality": "French"
+      }
+    ],
+    "year": 2005
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "148",
+    "wins": "13",
+    "Driver": {
+      "driverId": "michael_schumacher",
+      "givenName": "Michael",
+      "familyName": "Schumacher",
+      "nationality": "German"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 2004
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "93",
+    "wins": "6",
+    "Driver": {
+      "driverId": "michael_schumacher",
+      "givenName": "Michael",
+      "familyName": "Schumacher",
+      "nationality": "German"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 2003
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "144",
+    "wins": "11",
+    "Driver": {
+      "driverId": "michael_schumacher",
+      "givenName": "Michael",
+      "familyName": "Schumacher",
+      "nationality": "German"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 2002
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "123",
+    "wins": "9",
+    "Driver": {
+      "driverId": "michael_schumacher",
+      "givenName": "Michael",
+      "familyName": "Schumacher",
+      "nationality": "German"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 2001
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "108",
+    "wins": "9",
+    "Driver": {
+      "driverId": "michael_schumacher",
+      "givenName": "Michael",
+      "familyName": "Schumacher",
+      "nationality": "German"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 2000
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "76",
+    "wins": "5",
+    "Driver": {
+      "driverId": "hakkinen",
+      "givenName": "Mika",
+      "familyName": "Häkkinen",
+      "nationality": "Finnish"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 1999
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "100",
+    "wins": "8",
+    "Driver": {
+      "driverId": "hakkinen",
+      "givenName": "Mika",
+      "familyName": "Häkkinen",
+      "nationality": "Finnish"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 1998
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "81",
+    "wins": "7",
+    "Driver": {
+      "driverId": "villeneuve",
+      "givenName": "Jacques",
+      "familyName": "Villeneuve",
+      "nationality": "Canadian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "williams",
+        "name": "Williams",
+        "nationality": "British"
+      }
+    ],
+    "year": 1997
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "97",
+    "wins": "8",
+    "Driver": {
+      "driverId": "damon_hill",
+      "givenName": "Damon",
+      "familyName": "Hill",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "williams",
+        "name": "Williams",
+        "nationality": "British"
+      }
+    ],
+    "year": 1996
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "102",
+    "wins": "9",
+    "Driver": {
+      "driverId": "michael_schumacher",
+      "givenName": "Michael",
+      "familyName": "Schumacher",
+      "nationality": "German"
+    },
+    "Constructors": [
+      {
+        "constructorId": "benetton",
+        "name": "Benetton",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 1995
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "92",
+    "wins": "8",
+    "Driver": {
+      "driverId": "michael_schumacher",
+      "givenName": "Michael",
+      "familyName": "Schumacher",
+      "nationality": "German"
+    },
+    "Constructors": [
+      {
+        "constructorId": "benetton",
+        "name": "Benetton",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 1994
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "99",
+    "wins": "7",
+    "Driver": {
+      "driverId": "prost",
+      "givenName": "Alain",
+      "familyName": "Prost",
+      "nationality": "French"
+    },
+    "Constructors": [
+      {
+        "constructorId": "williams",
+        "name": "Williams",
+        "nationality": "British"
+      }
+    ],
+    "year": 1993
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "108",
+    "wins": "9",
+    "Driver": {
+      "driverId": "mansell",
+      "givenName": "Nigel",
+      "familyName": "Mansell",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "williams",
+        "name": "Williams",
+        "nationality": "British"
+      }
+    ],
+    "year": 1992
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "96",
+    "wins": "7",
+    "Driver": {
+      "driverId": "senna",
+      "givenName": "Ayrton",
+      "familyName": "Senna",
+      "nationality": "Brazilian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 1991
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "78",
+    "wins": "6",
+    "Driver": {
+      "driverId": "senna",
+      "givenName": "Ayrton",
+      "familyName": "Senna",
+      "nationality": "Brazilian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 1990
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "76",
+    "wins": "4",
+    "Driver": {
+      "driverId": "prost",
+      "givenName": "Alain",
+      "familyName": "Prost",
+      "nationality": "French"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 1989
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "90",
+    "wins": "8",
+    "Driver": {
+      "driverId": "senna",
+      "givenName": "Ayrton",
+      "familyName": "Senna",
+      "nationality": "Brazilian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 1988
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "73",
+    "wins": "3",
+    "Driver": {
+      "driverId": "piquet",
+      "givenName": "Nelson",
+      "familyName": "Piquet",
+      "nationality": "Brazilian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "williams",
+        "name": "Williams",
+        "nationality": "British"
+      }
+    ],
+    "year": 1987
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "72",
+    "wins": "4",
+    "Driver": {
+      "driverId": "prost",
+      "givenName": "Alain",
+      "familyName": "Prost",
+      "nationality": "French"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 1986
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "73",
+    "wins": "5",
+    "Driver": {
+      "driverId": "prost",
+      "givenName": "Alain",
+      "familyName": "Prost",
+      "nationality": "French"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 1985
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "72",
+    "wins": "5",
+    "Driver": {
+      "driverId": "lauda",
+      "givenName": "Niki",
+      "familyName": "Lauda",
+      "nationality": "Austrian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 1984
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "59",
+    "wins": "3",
+    "Driver": {
+      "driverId": "piquet",
+      "givenName": "Nelson",
+      "familyName": "Piquet",
+      "nationality": "Brazilian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "brabham",
+        "name": "Brabham",
+        "nationality": "British"
+      }
+    ],
+    "year": 1983
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "44",
+    "wins": "1",
+    "Driver": {
+      "driverId": "keke_rosberg",
+      "givenName": "Keke",
+      "familyName": "Rosberg",
+      "nationality": "Finnish"
+    },
+    "Constructors": [
+      {
+        "constructorId": "williams",
+        "name": "Williams",
+        "nationality": "British"
+      }
+    ],
+    "year": 1982
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "50",
+    "wins": "3",
+    "Driver": {
+      "driverId": "piquet",
+      "givenName": "Nelson",
+      "familyName": "Piquet",
+      "nationality": "Brazilian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "brabham",
+        "name": "Brabham",
+        "nationality": "British"
+      }
+    ],
+    "year": 1981
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "67",
+    "wins": "5",
+    "Driver": {
+      "driverId": "jones",
+      "givenName": "Alan",
+      "familyName": "Jones",
+      "nationality": "Australian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "williams",
+        "name": "Williams",
+        "nationality": "British"
+      }
+    ],
+    "year": 1980
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "51",
+    "wins": "3",
+    "Driver": {
+      "driverId": "scheckter",
+      "givenName": "Jody",
+      "familyName": "Scheckter",
+      "nationality": "South African"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 1979
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "64",
+    "wins": "6",
+    "Driver": {
+      "driverId": "mario_andretti",
+      "givenName": "Mario",
+      "familyName": "Andretti",
+      "nationality": "American"
+    },
+    "Constructors": [
+      {
+        "constructorId": "team_lotus",
+        "name": "Team Lotus",
+        "nationality": "British"
+      }
+    ],
+    "year": 1978
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "70",
+    "wins": "3",
+    "Driver": {
+      "driverId": "lauda",
+      "givenName": "Niki",
+      "familyName": "Lauda",
+      "nationality": "Austrian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 1977
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "69",
+    "wins": "6",
+    "Driver": {
+      "driverId": "hunt",
+      "givenName": "James",
+      "familyName": "Hunt",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 1976
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "64.5",
+    "wins": "5",
+    "Driver": {
+      "driverId": "lauda",
+      "givenName": "Niki",
+      "familyName": "Lauda",
+      "nationality": "Austrian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 1975
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "55",
+    "wins": "3",
+    "Driver": {
+      "driverId": "emerson_fittipaldi",
+      "givenName": "Emerson",
+      "familyName": "Fittipaldi",
+      "nationality": "Brazilian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    ],
+    "year": 1974
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "71",
+    "wins": "5",
+    "Driver": {
+      "driverId": "stewart",
+      "givenName": "Jackie",
+      "familyName": "Stewart",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "tyrrell",
+        "name": "Tyrrell",
+        "nationality": "British"
+      }
+    ],
+    "year": 1973
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "61",
+    "wins": "5",
+    "Driver": {
+      "driverId": "emerson_fittipaldi",
+      "givenName": "Emerson",
+      "familyName": "Fittipaldi",
+      "nationality": "Brazilian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "team_lotus",
+        "name": "Team Lotus",
+        "nationality": "British"
+      }
+    ],
+    "year": 1972
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "62",
+    "wins": "6",
+    "Driver": {
+      "driverId": "stewart",
+      "givenName": "Jackie",
+      "familyName": "Stewart",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "tyrrell",
+        "name": "Tyrrell",
+        "nationality": "British"
+      }
+    ],
+    "year": 1971
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "45",
+    "wins": "5",
+    "Driver": {
+      "driverId": "rindt",
+      "givenName": "Jochen",
+      "familyName": "Rindt",
+      "nationality": "Austrian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "team_lotus",
+        "name": "Team Lotus",
+        "nationality": "British"
+      }
+    ],
+    "year": 1970
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "63",
+    "wins": "6",
+    "Driver": {
+      "driverId": "stewart",
+      "givenName": "Jackie",
+      "familyName": "Stewart",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "matra-ford",
+        "name": "Matra-Ford",
+        "nationality": "French"
+      }
+    ],
+    "year": 1969
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "48",
+    "wins": "3",
+    "Driver": {
+      "driverId": "hill",
+      "givenName": "Graham",
+      "familyName": "Hill",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "lotus-ford",
+        "name": "Lotus-Ford",
+        "nationality": "British"
+      }
+    ],
+    "year": 1968
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "51",
+    "wins": "2",
+    "Driver": {
+      "driverId": "hulme",
+      "givenName": "Denny",
+      "familyName": "Hulme",
+      "nationality": "New Zealander"
+    },
+    "Constructors": [
+      {
+        "constructorId": "brabham-repco",
+        "name": "Brabham-Repco",
+        "nationality": "British"
+      }
+    ],
+    "year": 1967
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "42",
+    "wins": "4",
+    "Driver": {
+      "driverId": "jack_brabham",
+      "givenName": "Jack",
+      "familyName": "Brabham",
+      "nationality": "Australian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "brabham-repco",
+        "name": "Brabham-Repco",
+        "nationality": "British"
+      }
+    ],
+    "year": 1966
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "54",
+    "wins": "6",
+    "Driver": {
+      "driverId": "clark",
+      "givenName": "Jim",
+      "familyName": "Clark",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "lotus-climax",
+        "name": "Lotus-Climax",
+        "nationality": "British"
+      }
+    ],
+    "year": 1965
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "40",
+    "wins": "2",
+    "Driver": {
+      "driverId": "surtees",
+      "givenName": "John",
+      "familyName": "Surtees",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 1964
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "54",
+    "wins": "7",
+    "Driver": {
+      "driverId": "clark",
+      "givenName": "Jim",
+      "familyName": "Clark",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "lotus-climax",
+        "name": "Lotus-Climax",
+        "nationality": "British"
+      }
+    ],
+    "year": 1963
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "42",
+    "wins": "4",
+    "Driver": {
+      "driverId": "hill",
+      "givenName": "Graham",
+      "familyName": "Hill",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "brm",
+        "name": "BRM",
+        "nationality": "British"
+      }
+    ],
+    "year": 1962
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "34",
+    "wins": "2",
+    "Driver": {
+      "driverId": "phil_hill",
+      "givenName": "Phil",
+      "familyName": "Hill",
+      "nationality": "American"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 1961
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "43",
+    "wins": "5",
+    "Driver": {
+      "driverId": "jack_brabham",
+      "givenName": "Jack",
+      "familyName": "Brabham",
+      "nationality": "Australian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "cooper-climax",
+        "name": "Cooper-Climax",
+        "nationality": "British"
+      }
+    ],
+    "year": 1960
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "31",
+    "wins": "2",
+    "Driver": {
+      "driverId": "jack_brabham",
+      "givenName": "Jack",
+      "familyName": "Brabham",
+      "nationality": "Australian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "cooper-climax",
+        "name": "Cooper-Climax",
+        "nationality": "British"
+      }
+    ],
+    "year": 1959
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "42",
+    "wins": "1",
+    "Driver": {
+      "driverId": "hawthorn",
+      "givenName": "Mike",
+      "familyName": "Hawthorn",
+      "nationality": "British"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 1958
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "40",
+    "wins": "4",
+    "Driver": {
+      "driverId": "fangio",
+      "givenName": "Juan",
+      "familyName": "Fangio",
+      "nationality": "Argentine"
+    },
+    "Constructors": [
+      {
+        "constructorId": "maserati",
+        "name": "Maserati",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 1957
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "30",
+    "wins": "3",
+    "Driver": {
+      "driverId": "fangio",
+      "givenName": "Juan",
+      "familyName": "Fangio",
+      "nationality": "Argentine"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 1956
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "40",
+    "wins": "4",
+    "Driver": {
+      "driverId": "fangio",
+      "givenName": "Juan",
+      "familyName": "Fangio",
+      "nationality": "Argentine"
+    },
+    "Constructors": [
+      {
+        "constructorId": "mercedes",
+        "name": "Mercedes",
+        "nationality": "German"
+      }
+    ],
+    "year": 1955
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "42",
+    "wins": "6",
+    "Driver": {
+      "driverId": "fangio",
+      "givenName": "Juan",
+      "familyName": "Fangio",
+      "nationality": "Argentine"
+    },
+    "Constructors": [
+      {
+        "constructorId": "maserati",
+        "name": "Maserati",
+        "nationality": "Italian"
+      },
+      {
+        "constructorId": "mercedes",
+        "name": "Mercedes",
+        "nationality": "German"
+      }
+    ],
+    "year": 1954
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "34.5",
+    "wins": "5",
+    "Driver": {
+      "driverId": "ascari",
+      "givenName": "Alberto",
+      "familyName": "Ascari",
+      "nationality": "Italian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 1953
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "36",
+    "wins": "6",
+    "Driver": {
+      "driverId": "ascari",
+      "givenName": "Alberto",
+      "familyName": "Ascari",
+      "nationality": "Italian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    ],
+    "year": 1952
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "31",
+    "wins": "3",
+    "Driver": {
+      "driverId": "fangio",
+      "givenName": "Juan",
+      "familyName": "Fangio",
+      "nationality": "Argentine"
+    },
+    "Constructors": [
+      {
+        "constructorId": "alfa",
+        "name": "Alfa Romeo",
+        "nationality": "Swiss"
+      }
+    ],
+    "year": 1951
+  },
+  {
+    "position": "1",
+    "positionText": "1",
+    "points": "30",
+    "wins": "3",
+    "Driver": {
+      "driverId": "farina",
+      "givenName": "Nino",
+      "familyName": "Farina",
+      "nationality": "Italian"
+    },
+    "Constructors": [
+      {
+        "constructorId": "alfa",
+        "name": "Alfa Romeo",
+        "nationality": "Swiss"
+      }
+    ],
+    "year": 1950
+  }
+]

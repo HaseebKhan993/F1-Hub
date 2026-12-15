@@ -1,0 +1,23 @@
+@startuml
+left to right direction
+skinparam shadowing false
+skinparam dpi 155
+skinparam defaultFontName DejaVu Sans
+skinparam usecaseBackgroundColor #EDF3FA
+skinparam usecaseBorderColor #234061
+skinparam actorBorderColor #234061
+skinparam arrowColor #375273
+actor "F1 fan" as F
+rectangle "Pitwall  /  History" {
+  usecase "UC05  Browse driver champions" as C
+  usecase "Filter by year, team or name" as Q
+  usecase "UC06  Look up a Grand Prix" as R
+  usecase "Display selected race" as D
+  usecase "Show podium and order" as O
+}
+F -- C
+F -- R
+Q ..> C : <<extend>>\n[query entered]
+R ..> D : <<include>>
+O ..> D : <<extend>>\n[results available]
+@enduml

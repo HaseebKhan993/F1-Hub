@@ -1,0 +1,28 @@
+@startuml
+left to right direction
+skinparam shadowing false
+skinparam dpi 155
+skinparam defaultFontName DejaVu Sans
+skinparam usecaseBackgroundColor #EDF3FA
+skinparam usecaseBorderColor #234061
+skinparam actorBorderColor #234061
+skinparam arrowColor #375273
+actor "F1 fan" as F
+rectangle "Pitwall  /  Season explorer" {
+  usecase "UC01  Browse calendar" as C
+  usecase "UC02  Inspect driver" as D
+  usecase "UC03  Inspect constructor" as T
+  usecase "UC04  Compare standings" as S
+  usecase "UC07  Select season" as Y
+  usecase "UC08  Download season" as R
+}
+actor "Jolpica F1 API" as J
+F -- C
+F -- D
+F -- T
+F -- S
+F -- Y
+F -- R
+R -- J
+R ..> Y : <<extend>>\n[uncached online year]
+@enduml
