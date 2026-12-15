@@ -60,7 +60,7 @@ fun Pitwall() {
             } catch (e: Exception) {
                 if (e is CancellationException) throw e
                 val reason = when (e) {
-                    is java.net.http.HttpTimeoutException -> "The request timed out."
+                    is java.net.SocketTimeoutException -> "The request timed out."
                     is java.net.ConnectException -> "Check your internet connection."
                     is java.io.IOException -> e.message ?: "Connection failed."
                     else -> "No usable data returned."

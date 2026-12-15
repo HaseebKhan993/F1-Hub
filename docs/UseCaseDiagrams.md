@@ -1,6 +1,6 @@
 # Use case diagrams
 
-The fan is the user of the desktop application. Jolpica F1 participates only when a season is downloaded. The archive is internal to Pitwall.
+The fan is the user of the Android app or the companion desktop application. Jolpica F1 participates only when a season is downloaded. The archive is internal to Pitwall.
 
 ## Season tasks
 

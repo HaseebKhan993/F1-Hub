@@ -7,22 +7,25 @@ The repository root is the folder containing `settings.gradle.kts`. All paths be
 | [README.md](../README.md) | Entry point, setup, feature overview and document index |
 | [build.gradle.kts](../build.gradle.kts), [settings.gradle.kts](../settings.gradle.kts), [gradle.properties](../gradle.properties) | JVM target, Kotlin and Compose plugins, dependencies and project settings |
 | [gradle/wrapper](../gradle/wrapper), [gradlew](../gradlew), [gradlew.bat](../gradlew.bat) | Versioned Gradle launcher, including its required small wrapper JAR |
-| [src/main/kotlin/pitwall](../src/main/kotlin/pitwall) | Desktop UI, data model and repository |
-| [src/main/java/pitwall](../src/main/java/pitwall) | HTTPS client, timeouts and throttling |
-| [src/main/resources/data](../src/main/resources/data) | Offline JSON snapshots and champions |
+| [app](../app) | Android application, manifest, mobile UI, view model and phone tests |
+| [core/src/main/kotlin/pitwall](../core/src/main/kotlin/pitwall) | Shared data model, archive reader, season loader and searches |
+| [shared-ui](../shared-ui) | Compose branding, race car and team colours |
+| [src/main/kotlin/pitwall](../src/main/kotlin/pitwall) | Companion desktop UI |
+| [core/src/main/java/pitwall](../core/src/main/java/pitwall) | HTTPS client, timeouts and throttling |
+| [core/src/main/resources/data](../core/src/main/resources/data) | Offline JSON snapshots and champions |
 | [src/test/kotlin/pitwall](../src/test/kotlin/pitwall) | Repeatable JUnit tests with no network dependency |
 | [docs](.) | Proposal, requirements, backlog, stories, diagrams, testing and demo |
-| [diagrams](diagrams) and [screenshots](screenshots) | PlantUML sources, rendered PNG files and actual desktop captures |
-| [.github/workflows/verify.yml](../.github/workflows/verify.yml) | Linux test and packaging workflow for GitHub Actions |
+| [diagrams](diagrams) and [screenshots](screenshots) | PlantUML sources, rendered PNG files and Android and desktop captures |
+| [.github/workflows/verify.yml](../.github/workflows/verify.yml) | Android and desktop test and packaging workflow for GitHub Actions |
 | [.gitignore](../.gitignore) and [.gitattributes](../.gitattributes) | Build exclusions, line endings and binary handling |
 
 ## Data flow
 
-1. `Main.kt` opens a Compose window, keeps the active year and page, and loads 2026 from the archive. A user selection determines the view.
+1. `MainActivity.kt` opens the Android interface. Its `SeasonModel` loads the default offline season in the background and keeps the selected data when the device rotates.
 2. `Repository.kt` parses JSON with kotlinx.serialization. The offline files contain trimmed Jolpica response objects. Online data passes through the same decoder.
 3. `Jolpica.java` fetches HTTPS responses on a background dispatcher. The loader joins different pages by round and sorts the finishers by position.
-4. `Season.kt` calculates podiums, line-ups, upcoming races and search matches. `Races.kt` and `People.kt` display them using the shared components in `Design.kt`.
-5. A successful refresh replaces the selected season and remains in memory for the session. A failed refresh leaves the previous season untouched. Closing the window clears downloaded data.
+4. `Season.kt` calculates podiums, line-ups, upcoming races and search matches. On Android, `Browser.kt` lists the available records and `Details.kt` shows individual results and profiles. The desktop build uses `Main.kt`, `Races.kt` and `People.kt`.
+5. A successful refresh replaces the selected season and remains in memory for the session. A failed refresh leaves the previous season untouched. Downloads last for the current session.
 
 ## Version control
 

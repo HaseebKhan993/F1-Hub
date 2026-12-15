@@ -1,7 +1,7 @@
 # Requirements specification
 
 **CP3490 · Pitwall · Release 1.0**  
-This specification covers a single-user, read-only desktop application. The fan is the primary actor. Jolpica F1 supplies external records. The instructor can reproduce the same tasks as a fan.
+This specification covers a single-user, read-only Android app and its optional desktop companion. The fan is the primary actor. Jolpica F1 supplies external records. The instructor can reproduce the same tasks as a fan.
 
 ## Repository organization
 
@@ -27,10 +27,10 @@ These are acceptance targets. Recorded observations and remaining platform check
 
 | ID | Quality | Measurable target | Verification |
 | --- | --- | --- | --- |
-| NFR01 | Portability | Build from a clean checkout with the Gradle wrapper and JDK 21. Require no Android SDK or separate database. | Run the documented clean build on a desktop machine. |
+| NFR01 | Portability | Build a debug APK with the Gradle wrapper, JDK 21 and Android SDK 35. Support API 26 and above. | Check the APK manifest and run on an Android phone or virtual device. |
 | NFR02 | Availability | All six views must work for each bundled season with the network disabled after initial setup. | Disconnect, restart and perform M01–M06 for each year. |
-| NFR03 | Responsiveness | Network work must run off the UI thread, with a visible loading state and a 15-second timeout per HTTP request. | Review the coroutine and Java client. Navigate during a refresh. |
-| NFR04 | Usability | At 1180 × 770 logical pixels, all six navigation labels, the active year where applicable and the data source must be readable without horizontal scrolling. | Inspect the six views and use the vertical scrollbars. |
+| NFR03 | Responsiveness | Network work must run off the UI thread, with a visible loading state and a 15-second HTTP read timeout. | Review the coroutine and Java client. Navigate during a refresh. |
+| NFR04 | Usability | At 390 × 844 dp, keep five navigation tabs visible. Make all six features accessible, with Drivers and Constructors grouped under Grid. | Use the phone walkthrough, vertical scrolling and Back. |
 | NFR05 | Data integrity | Preserve fractional points, merge split races and distinguish unpublished results from zero points. | Check the 2021 champion’s 395.5 points, Miami 2024 and a race with no results. |
 | NFR06 | Privacy | No account, API secret, telemetry or search string sent to the service. Only season and pagination parameters leave the app. | Review the request paths and search functions. |
 | NFR07 | Maintainability | A single test command must run the regression suite using local data without an API connection once dependencies are cached. | Run the offline test command from the README. |
@@ -41,4 +41,4 @@ These are acceptance targets. Recorded observations and remaining platform check
 - Points and wins come from published standings. The app counts one podium per top-three Grand Prix result. Sprint points can contribute to championship totals, so the app does not reconstruct the championship from race points.
 - The championship archive covers 1950–2026. A title is counted by driver ID. A constructor profile lists previous drivers’ title years under the same team name. Historical renames are not merged.
 - Dates use UTC. A race without results is labelled Upcoming, Today or Awaiting results according to its date. A published result takes priority.
-- Historical records depend on API coverage. For years before 1958, no constructor standings are requested. Switching to Champions always shows the bundled archive.
+- Historical records depend on API coverage. For years before 1958, no constructor standings are requested. Switching to Titles always shows the bundled archive.

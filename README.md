@@ -1,57 +1,55 @@
-# F1-Hub
-An application for Formula 1 enthusiasts to view race calendars, driver and constructor standings, previous world champions and historical race results.
-
-## Pitwall
+# F1-Hub · Android
 
 **CP3490 · Software Engineering term project · Haseeb Khan**
 
-Pitwall is a desktop Formula 1 reference app. Find a Grand Prix, read the finishing order and compare driver and constructor standings without leaving the selected season. The app opens with local data and offers an optional Jolpica F1 refresh.
+F1 Hub is a native Kotlin Android app for following Formula 1. The in-app name is **Pitwall**. Pick a year, find a Grand Prix and open its complete finishing order. Compare drivers, teams and championships across the same season. The APK includes the 2024, 2025 and 2026 seasons and the 1950–2026 title archive.
 
-**[Start here · Illustrated run and demo guide](docs/RunAndDemo.md)**
+**[Android installation and demo guide](docs/RunAndDemo.md)** · [Build and APK downloads](https://github.com/HaseebKhan993/F1-Hub/actions) · [Requirements](docs/RequirementsSpecification.md)
 
-![Pitwall desktop calendar](docs/screenshots/start.png)
+![App calendar, search and Monaco finishing order from the Android UI test](docs/android/races.jpg)
 
-## Run the source project
+## Run on Android
 
-Install a desktop [JDK 21](https://adoptium.net/temurin/releases/?version=21). Open a terminal in the directory that contains this README and `settings.gradle.kts`. Check `java -version`. Use the included Gradle wrapper. The first build needs internet access for dependencies.
+1. Clone the repository or download and extract the source. Open the folder containing `settings.gradle.kts` in Android Studio.
+2. Install Android SDK Platform 35 and Build-Tools 35.0.0. Choose JDK 21 for Gradle. Connect to the internet for the first sync.
+3. Start a virtual Android phone in Device Manager or connect an Android device running API 26 or newer.
+4. Select the **app** configuration and the device, then click **Run**. Tap the year at the top, choose **2024**, search for **Monaco** and open round 8.
 
-| Task | Windows PowerShell | macOS or Linux |
-| --- | --- | --- |
-| Start the desktop app | `.\gradlew.bat run` | `bash gradlew run` |
-| Run JUnit tests | `.\gradlew.bat test` | `bash gradlew test` |
-| Repeat tests offline after setup | `.\gradlew.bat --offline test --rerun-tasks` | `bash gradlew --offline test --rerun-tasks` |
-| Build a JAR for this computer | `.\gradlew.bat packageUberJarForCurrentOS` | `bash gradlew packageUberJarForCurrentOS` |
+To install a prebuilt APK, sign in to GitHub, open a successful **Verify F1 Hub** workflow and download the **F1-Hub-Android** artifact. Extract it and open `app-debug.apk` on Android. This is a debug build for coursework.
 
-For Android Studio or IntelliJ IDEA, open the project root, use JDK 21 for Gradle, wait for sync and run the same command in the IDE terminal. The target is Compose Desktop on the JVM. No emulator, Android SDK, API key, database or local server is needed.
+## Explore the app
 
-The packaged file appears in `build/compose/jars/`. Run it with `java -jar` followed by its actual filename or full path. The Gradle run task stays active until the window is closed.
-
-## Try the six views
-
-1. **Race calendar** · Select 2024 and search for Monaco. Click the result.
-2. **Race results** · Check the podium and scroll through all 20 entries.
-3. **Drivers** · Inspect Max Verstappen's team, wins, podiums and points.
-4. **Constructors** · Select McLaren to see its line-up and achievements.
-5. **Standings** · Switch between the two championships.
-6. **World champions** · Search for 2020 to see Lewis Hamilton's record.
-
-The offline seasons are 2024, 2025 and 2026. The archive covers drivers’ champions from 1950 through 2026. Earlier seasons use the network and depend on API coverage. **Refresh online** requests the selected season. The sidebar identifies the source. If a request fails, the previous season remains available.
-
-## Documentation
-
-| Project material | File |
+| Tab | What to try |
 | --- | --- |
-| Scope and stakeholders | [Project proposal](docs/ProjectProposal.md) |
-| Folder structure and architecture | [Repository organization](docs/RepositoryOrganization.md) |
-| Functional and non-functional requirements | [Requirements specification](docs/RequirementsSpecification.md) |
-| Priorities, effort and traceability | [Product backlog](docs/ProductBacklog.md) |
-| Acceptance criteria | [User stories](docs/UserStories.md) |
-| Actors and interactions | [Use case diagrams](docs/UseCaseDiagrams.md) |
-| Decisions and alternate flows | [Activity diagrams](docs/ActivityDiagrams.md) |
-| Verification and known limits | [Testing](docs/Testing.md) |
-| Presentation | [Demonstration guide](docs/Demo.md) |
-| Data, licence and development assistance | [Data sources](docs/DataSources.md) |
+| Calendar | Find an event by Grand Prix, city or circuit. |
+| Results | View the winner, podium, points and complete result order. |
+| Grid | Open a driver profile, then switch to Constructors and inspect a team. |
+| Standings | Switch between driver and team championships. |
+| Titles | Search by year, champion or team and see career title totals. |
 
-## Data credit
+![Android driver profile, constructor profile and standings](docs/android/grid.jpg)
+
+The optional refresh uses Jolpica F1. Older season data depends on provider coverage. If a download fails, the current season remains available. Screen captures in this guide come from a simulated Android 15 activity using Robolectric.
+
+## Developer commands
+
+Run at the project root. On Windows PowerShell replace `bash gradlew` with `.\gradlew.bat`.
+
+```sh
+bash gradlew :app:assembleDebug :app:testDebugUnitTest :test
+bash gradlew :app:installDebug
+```
+
+The first command builds the APK and runs the Android UI test and shared logic tests. The second installs on a running emulator or authorised Android device. The APK is in `app/build/outputs/apk/debug/`.
+
+## Coursework
+
+| Material | Open |
+| --- | --- |
+| Planning | [Proposal](docs/ProjectProposal.md) · [Repository organisation](docs/RepositoryOrganization.md) |
+| Specification | [Requirements specification](docs/RequirementsSpecification.md) · [Product backlog](docs/ProductBacklog.md) · [User stories](docs/UserStories.md) |
+| Design | [Use case diagrams](docs/UseCaseDiagrams.md) · [Activity diagrams](docs/ActivityDiagrams.md) |
+| Verification | [Tests](docs/Testing.md) · [Demo script](docs/Demo.md) · [Run and demo](docs/RunAndDemo.md) |
+| Project notes | [Data sources and development assistance](docs/DataSources.md) · [Optional desktop version](docs/Desktop.md) |
 
 Race data by [Jolpica F1](https://github.com/jolpica/jolpica-f1). Trimmed and combined snapshots are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). This educational project is independent of Formula 1 and its teams.

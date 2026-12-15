@@ -1,4 +1,4 @@
-name: Verify Pitwall
+name: Verify F1 Hub
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -12,4 +12,22 @@ jobs:
           distribution: temurin
           java-version: '21'
       - uses: gradle/actions/setup-gradle@v4
-      - run: bash gradlew --no-daemon test packageUberJarForCurrentOS
+      - name: Build the Android debug APK and run tests
+        run: bash gradlew --no-daemon :app:assembleDebug :app:testDebugUnitTest :test
+      - name: Save the Android APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: F1-Hub-Android
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+      - name: Save test reports and phone previews
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: F1-Hub-checks
+          path: |
+            app/build/phone-preview/
+            app/build/reports/tests/
+            build/reports/tests/
+      - name: Check the companion desktop build
+        run: bash gradlew --no-daemon :packageUberJarForCurrentOS

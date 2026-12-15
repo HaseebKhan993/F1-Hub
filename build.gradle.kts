@@ -1,6 +1,8 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
+    id("com.android.application") version "8.9.2" apply false
+    kotlin("android") version "2.1.20" apply false
     kotlin("jvm") version "2.1.20"
     id("org.jetbrains.kotlin.plugin.compose") version "2.1.20"
     id("org.jetbrains.compose") version "1.8.2"
@@ -12,6 +14,7 @@ repositories {
 }
 
 kotlin {
+    sourceSets.named("main") { kotlin.srcDir("shared-ui") }
     compilerOptions { jvmTarget.set(JvmTarget.JVM_17) }
 }
 java {
@@ -21,7 +24,7 @@ java {
 
 dependencies {
     implementation(compose.desktop.currentOs)
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.1")
+    implementation(project(":core"))
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-swing:1.10.2")
     testImplementation("junit:junit:4.13.2")
 }
